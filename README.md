@@ -49,6 +49,7 @@ A web application prototype for organizing and analyzing real estate opportuniti
 - Broker CRM and property status management
 
 🔗 Live Prototype (https://kaunas-property-scout.lovable.app)
+💻 [GitHub Repository](https://github.com/lizaliza69107-sudo/kaunas-property-scout)
 
 (Developed with AI-assisted tools, including Lovable and Grok Build)
 
