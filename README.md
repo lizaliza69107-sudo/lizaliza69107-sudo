@@ -27,7 +27,7 @@ An English-speaking practice application I'm developing with two learning modes:
 🔗 [GitHub Repository](https://github.com/lizaliza69107-sudo/teachhub-speaking-trainer)
 
  🛒 Eneba Marketplace
-**Full-Stack Practice | React · TypeScript · PHP · PostgreSQL**
+Full-Stack Practice | React · TypeScript · PHP · PostgreSQL
 
 A marketplace prototype built as part of a software engineering internship application.
 
@@ -39,7 +39,7 @@ A marketplace prototype built as part of a software engineering internship appli
 🔗 [GitHub Repository](https://github.com/lizaliza69107-sudo/eneba-marketplace)
 
  🏠 Kaunas Property Tracker
-**Real Estate Analytics | AI-Assisted Development**
+Real Estate Analytics | AI-Assisted Development
 
 A web application prototype for organizing and analyzing real estate opportunities in Kaunas.
 
@@ -62,8 +62,6 @@ My own English education project, combining teaching experience with digital too
 - Student reviews and online learning resources
 
 🌐 Visit TeachHub (https://yourteachhub.com)
-
-💻 GitHub Repository (https://github.com/lizaliza69107-sudo/teach-hub)
 
 ---
 
