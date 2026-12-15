@@ -70,7 +70,7 @@ My own English education project, combining teaching experience with digital too
 
 Frontend: HTML, CSS, JavaScript, React, TypeScript
 
-Backend & Databases:** PHP, PostgreSQL, SQL
+Backend & Databases: PHP, PostgreSQL, SQL
 
 Tools & Platforms: Git, GitHub, Linux, Lovable, Grok Build
 
